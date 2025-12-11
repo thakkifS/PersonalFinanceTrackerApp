@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_background_image.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/background_image.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/layout_item_transaction.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/layout_activity_launch.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/layout/activity_launch.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/layout_activity_category_chart.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/layout/activity_category_chart.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_gradient_background.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/gradient_background.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/xml_backup_rules.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/layout_activity_transaction.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/layout/activity_transaction.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/layout_activity_reminder_settings.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/layout/activity_reminder_settings.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/layout_spinner_dropdown_item.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/layout/spinner_dropdown_item.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/layout_spinner_item.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/layout/spinner_item.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_header_background.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/header_background.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-hdpi_bgimage.jpeg.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-hdpi/bgimage.jpeg"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_edit_text_3d.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/edit_text_3d.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_button_tertiary.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/button_tertiary.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-hdpi_logo9715.png.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-hdpi/logo9715.png"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_button_secondary.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/button_secondary.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/layout_activity_transaction_list.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/layout/activity_transaction_list.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_warning_background.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/warning_background.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_ic_clock.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/ic_clock.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/layout_activity_budget.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/layout/activity_budget.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/drawable_button_primary.xml.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/drawable/button_primary.xml"
+    },
+    {
+        "merged": "com.example.personalfinancetrackerapp-debug-31:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.personalfinancetrackerapp-main-33:/mipmap-hdpi/ic_launcher.webp"
+    }
+]
